@@ -36,6 +36,12 @@ export const apartments: Apartment[] = [
   { id: 29, number: "A-505", section: "A", floor: 5, rooms: 3, area: 77.2, status: "reserved", price: 145000, plan: "/images/plans/plan-03_2.jpg" },
   { id: 30, number: "A-506", section: "A", floor: 5, rooms: 4, area: 108.5, status: "sold", price: 145000, plan: "/images/plans/plan-04_2.jpg" },
 
+ { id: 31, number: "A-601", section: "A", floor: 6, rooms: 1, area: 46.8,  status:  "free", price: 145000, plan: "/images/plans/plan-01_2.jpg",  },
+  { id: 32, number: "A-602", section: "A", floor: 6, rooms: 2, area: 58.4, status: "reserved", price: 145000, plan: "/images/plans/plan-02_1.jpg" },
+  { id: 33, number: "A-603", section: "A", floor: 6, rooms: 2, area: 56.4, status: "sold", price: 145000, plan: "/images/plans/plan-02_2.jpg" },
+  { id: 34, number: "A-604", section: "A", floor: 6, rooms: 3, area: 74.2, status: "free", price: 145000, plan: "/images/plans/plan-03_1.jpg" },
+  { id: 35, number: "A-605", section: "A", floor: 6, rooms: 3, area: 77.2, status: "reserved", price: 145000, plan: "/images/plans/plan-03_2.jpg" },
+  { id: 36, number: "A-606", section: "A", floor: 6, rooms: 4, area: 108.5, status: "sold", price: 145000, plan: "/images/plans/plan-04_2.jpg" },
 
 
   { id: 91, number: "B-101", section: "B", floor: 1, rooms: 1, area: 46.8,  status:  "free", price: 145000, plan: "/images/plans/plan-01_2.jpg",  },
