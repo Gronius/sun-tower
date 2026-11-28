@@ -4,6 +4,20 @@ function init() {
     '.building-map'
   );
 
+if (!mapContainer) {
+  console.warn('Building map: container not found');
+  return;
+}
+
+const windowsMap = mapContainer.querySelector<HTMLElement>(
+  '.building-map__windows'
+);
+
+if (!windowsMap) {
+  console.warn('Building map: windows layer not found');
+  return;
+} 
+
   const buildingMap = document.querySelector<HTMLElement>(
     '.building-map__overlay'
   );
@@ -31,7 +45,13 @@ function init() {
     const section = floor.getAttribute('data-section') ?? '';
     const floorNumber = floor.getAttribute('data-floor') ?? '';
 
+
+const windowsGroup = windowsMap.querySelector(
+  `#section-${section}-floor-${floorNumber}`
+);
+
     floor.addEventListener('mouseenter', () => {
+      windowsGroup?.classList.add('is-active');
       tooltip.innerHTML = `
         <div>Section ${section}</div>
         <div>Floor ${floorNumber}</div>
@@ -95,6 +115,7 @@ function init() {
 });
 
   floor.addEventListener('mouseleave', () => {
+   windowsGroup?.classList.remove('is-active'); 
       tooltip.style.opacity = '0';
       tooltip.style.display = 'none';
     });

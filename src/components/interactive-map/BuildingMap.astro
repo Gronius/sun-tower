@@ -102,18 +102,41 @@ import buildingWindows from '/maps/building-windows.svg?raw';
     /* pointer-events: none;  */
   }
 
-  .building-map__windows svg,
+  /* .building-map__windows svg,
   .building-map__overlay svg {
       width: 100%;
      height: 100%;
      display: block;
-      pointer-events: auto; /* дозволяє ловити полігони */
-  }
+      pointer-events: auto; 
+  } */
 
-    .building-map__windows svg path {
+  :global(.building-map__windows svg) {
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: auto;
+}
+
+    /* .building-map__windows svg path {
+  pointer-events: auto;
+  cursor: pointer;
+} */
+
+:global(.building-map__windows svg path) {
   pointer-events: auto;
   cursor: pointer;
 }
+
+:global(.building-map__windows svg > g) {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+:global(.building-map__windows svg > g.is-active) {
+  opacity: 1;
+}
+
+
   .building-map__tooltip {
       position: absolute;
       z-index: 10;

@@ -52,10 +52,14 @@
                cursor: pointer;
             }
 
-            .building-floor:hover {
+            <!-- .building-floor:hover {
             fill: #0057ff;
             opacity: 0.4;
-            }
+            } -->
+            .building-floor:hover {
+  fill: #5d7dad;
+  opacity: 0.32;
+}
          </style>
           
    </svg>
