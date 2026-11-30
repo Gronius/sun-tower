@@ -4,8 +4,8 @@ import buildingOverlay from '/maps/building-overlay.svg?raw';
 import buildingWindows from '/maps/building-windows.svg?raw';
 ---
 
-<section class="building-map-section">
-  <div class="container">
+<section class="building-map-section" id="choice">
+  <div class="container container--full">
  
     <div class="building-map-section__heading">
 
@@ -102,25 +102,12 @@ import buildingWindows from '/maps/building-windows.svg?raw';
     /* pointer-events: none;  */
   }
 
-  /* .building-map__windows svg,
-  .building-map__overlay svg {
-      width: 100%;
-     height: 100%;
-     display: block;
-      pointer-events: auto; 
-  } */
-
   :global(.building-map__windows svg) {
   width: 100%;
   height: 100%;
   display: block;
   pointer-events: auto;
 }
-
-    /* .building-map__windows svg path {
-  pointer-events: auto;
-  cursor: pointer;
-} */
 
 :global(.building-map__windows svg path) {
   pointer-events: auto;
@@ -135,7 +122,6 @@ import buildingWindows from '/maps/building-windows.svg?raw';
 :global(.building-map__windows svg > g.is-active) {
   opacity: 1;
 }
-
 
   .building-map__tooltip {
       position: absolute;
@@ -202,11 +188,17 @@ import buildingWindows from '/maps/building-windows.svg?raw';
       transform: translateY(-50%); 
     }
 
-
 @media (max-width: 767px) {
   .building-map {
     width: 100%;
    }
+   .building-map-section {
+        .container {
+      width:100%;
+      padding-inline: 0;
+    }
+   }
+
   }
 </style>
 

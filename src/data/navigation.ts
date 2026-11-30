@@ -5,11 +5,11 @@ export const navigation = [
   },
   {
     title: "Квартири",
-    href: "#apartments",
+    href: "#choice",
   },
   {
     title: "Планування",
-    href: "#plans",
+    href: "#floor-plans",
   },
   {
     title: "Галерея",
@@ -17,6 +17,6 @@ export const navigation = [
   },
   {
     title: "Контакти",
-    href: "#contacts",
+    href: "#consultation",
   },
 ];
